@@ -1,0 +1,18 @@
+Load Test Results
+============================================================
+Total Requests:    4140
+Successful:        4140
+Failed:            0
+Success Rate:      100.00%
+Requests/Second:   92.00
+
+Latency Statistics (ms):
+  Min:    5.40
+  Max:    58.02
+  Mean:   20.64
+  Median: 20.42
+  StdDev: 5.92
+  P50:    20.42
+  P95:    27.22
+  P99:    50.67
+============================================================
